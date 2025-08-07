@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Gemini Nano POC</string>
+    <string name="title_activity_transaction_details">TransactionDetailsActivity</string>
+</resources>
